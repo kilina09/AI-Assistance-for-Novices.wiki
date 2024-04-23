@@ -1,18 +1,19 @@
 Welcome to the AI-Assistance-for-Novices wiki!
 
-Project Proposal: AI Assistance for Novices
+# Project Proposal: AI Assistance for Novices
 
-Problem Statement:
+## Problem Statement:
 In the current landscape, the rapid proliferation of AI applications presents a challenge for individuals seeking to leverage AI in their professional domains. Novices face hurdles in understanding which AI tools are relevant to their specific roles (e.g., teacher, doctor, manager) and how to effectively integrate AI into their workflows to solve common problems.
 
-Solution Overview:
+## Solution Overview:
 Our project aims to develop an AI-powered platform that assists novices in understanding and implementing AI tools tailored to their professions. This platform will offer two main functionalities:
 
-Job-Specific AI Guidance:
+### Job-Specific AI Guidance:
 User Profiling: Upon sign-up, users will provide information about their job roles (e.g., teacher, doctor, manager) and areas of interest within AI.
 Tailored Recommendations: Using machine learning algorithms, the platform will analyze job-specific AI applications and curate a personalized list of recommended tools, frameworks, and resources for each user.
 
-Interactive Tutorials: The platform will provide step-by-step tutorials and demonstrations, customized for different professions, to help users understand how AI can enhance their workflows. For instance, a teacher might learn about AI tools for personalized learning, while a doctor might explore AI applications in diagnostics.
+### Interactive Tutorials: 
+The platform will provide step-by-step tutorials and demonstrations, customized for different professions, to help users understand how AI can enhance their workflows. For instance, a teacher might learn about AI tools for personalized learning, while a doctor might explore AI applications in diagnostics.
 
 Problem-Solving AI Modules:
 Common Challenges Identification: The platform will catalog common challenges encountered by novices when implementing AI in different professions (e.g., data collection, model training, integration with existing systems).
